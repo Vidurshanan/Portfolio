@@ -107,12 +107,12 @@
   }
   .term-head{
     display:flex; align-items:center; gap:6px;
-    padding:10px 14px; border-bottom:1px solid var(--line);
+    padding:10px 14px 10px 18px; border-bottom:1px solid var(--line);
     background:var(--panel-raised);
   }
   .term-head span{width:10px;height:10px;border-radius:50%;background:var(--line-bright);}
-  .term-head .title{margin-left:8px; color:var(--text-dim); font-size:11.5px;}
-  .term-body{padding:18px 18px 22px; color:var(--text-muted); min-height:150px;}
+  .term-head .title{color:var(--text-dim); font-size:11.5px;}
+  .term-body{padding:26px 18px 24px; color:var(--text-muted); min-height:150px; line-height:1.7;}
   .term-body .ln{margin-bottom:4px;}
   .term-body .prompt{color:var(--teal);}
   .term-body .path{color:var(--amber);}
@@ -341,7 +341,7 @@
 <section class="hero">
   <div class="wrap">
     <div class="term">
-      <div class="term-head"><span style="background:#E5484D"></span><span style="background:#F2A93B"></span><span style="background:#2BA6A4"></span><span class="title">session — bash</span></div>
+      <div class="term-head"><span class="title">session — bash</span><span style="margin-left:auto;background:#E5484D"></span><span style="background:#F2A93B"></span><span style="background:#2BA6A4"></span></div>
       <div class="term-body" id="termBody"></div>
     </div>
 
